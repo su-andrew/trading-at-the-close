@@ -1,0 +1,5 @@
+model,features,mean_mae,std_mae,mean_delta_vs_all_m2,folds_better_than_all_m2,folds,n_features
+lgbm_all_m2,all_m2,6.132054234800981,0.24734468541346918,0.0,0,3,29
+lgbm_all_m2_no_stock_id,all_m2_without_stock_id,6.133312388669281,0.24705154462497358,0.0012581538682994164,1,3,28
+lgbm_all_m2_no_stock_or_date,all_m2_without_stock_id_date_id,6.133460740664829,0.2492773708805864,0.001406505863848236,1,3,27
+lgbm_all_m2_no_date_id,all_m2_without_date_id,6.135680233605972,0.25253251284604034,0.0036259988049905565,0,3,28

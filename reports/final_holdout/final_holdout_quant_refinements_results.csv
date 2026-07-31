@@ -1,0 +1,5 @@
+model,features,mae,n_features,zero_sum,train_dates,holdout_dates,train_rows,holdout_rows,delta_vs_m2_lags,improvement_vs_m2_lags
+lgbm_m2_lags_quant_zero_sum,all_m2+lags+regime+cross_section+zero_sum_postprocess,5.867629111208465,71,True,0..455,456..480,4962892,275000,-0.006452304628076,0.006452304628076
+lgbm_m2_lags_quant,all_m2+lags+regime+cross_section,5.869487906460628,71,False,0..455,456..480,4962892,275000,-0.004593509375912852,0.004593509375912852
+lgbm_m2_lags_zero_sum,all_m2+lags+zero_sum_postprocess,5.871994386747957,47,True,0..455,456..480,4962892,275000,-0.002087029088583492,0.002087029088583492
+lgbm_m2_lags,all_m2+lags,5.874081415836541,47,False,0..455,456..480,4962892,275000,0.0,0.0

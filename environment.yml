@@ -1,0 +1,26 @@
+name: optiver-close
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - lightgbm
+  - xgboost
+  - optuna
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - pyarrow
+  - fastparquet
+  - tqdm
+  - numba
+  - statsmodels
+  - pip:
+      - kagglehub
+      - kaggle

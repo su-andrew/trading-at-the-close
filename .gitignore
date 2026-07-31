@@ -1,0 +1,22 @@
+# Data
+data/raw/
+data/processed/
+
+# Generated outputs
+submission.csv
+kaggle/*/submission.csv
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# Environment and local state
+.env
+.DS_Store
+.claude/
+
+# Jupyter execution scratch
+*.local-executed.ipynb

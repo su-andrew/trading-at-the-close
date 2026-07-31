@@ -1,0 +1,20 @@
+{
+  "id": "andrewsu2006/optiver-lgbm-lags",
+  "title": "Optiver LGBM Lags",
+  "code_file": "optiver-lgbm-lags.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "optiver-trading-at-the-close"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:e81148ce8405a2047cf7db685a7f46009dfb9e5f4d417458d75b7ea6d4d37671",
+  "machine_shape": "None"
+}
